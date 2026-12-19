@@ -10,6 +10,12 @@ This is a correction to an identity. The separate Somos‑8 recurrence for Hanke
 
 At $r=2$, the continued fraction begins $1+x+3x^2+\cdots$. The printed expression begins $1-5x+\cdots$. The Catalan factor cannot change the coefficient of $x$ because its argument starts at degree three.
 
+### The coefficient of $x$ from each display
+
+From the continued fraction display, with $base=1-\frac{1-(r-1)x}{1-rx}x-x^2-x^3g$ and $\frac{1-(r-1)x}{1-rx}x=x+x^2+O(x^3)$, the equation $base\cdot g=1$ gives $g_0=1$, $g_1=1$ and $g_2=3$, independent of $r$.
+
+From the printed display, the Catalan argument $x^3\frac{(1-rx)^2}{(1+(r+1)x+(r-2)x^2+rx^3)^2}$ starts at degree three, so the coefficients of $x$ and $x^2$ come from $s=\frac{1-rx}{1+(r+1)x+(r-2)x^2+rx^3}$: $s_1=-(2r+1)$ and $s_2=2r^2+2r+3$. These agree with the continued fraction only when $r=-1$ (then $s_1=1$ and $s_2=3$). With the sign correction, the same coefficients $1$ and $3$ are obtained for every $r$.
+
 ### Why the correction works
 
 In $\mathbb{Q}[[x]]$, put $A=1-rx$. The paper starts with
